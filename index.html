@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.className="js"</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Professional digital resume of Freddy Ficks, Generative AI Tools Practitioner.">
+<title>Freddy Ficks | Generative AI Tools Practitioner</title>
+<style>
+:root{--bg:#f4f7fb;--surface:#fff;--ink:#172338;--muted:#63718a;--line:#e3e9f2;--accent:#4169e1;--accent2:#17a58b;--navy:#10213a;--shadow:0 16px 45px rgba(19,38,67,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:60px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:.08em}.brand span{color:var(--accent)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs a{flex:none;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:700;color:var(--muted);white-space:nowrap}.tabs a:hover{color:var(--accent)}.tabs a.active{background:var(--accent);color:#fff}.js .tab{display:none}.js .tab.show{display:block}
+.menu{display:block;border:1px solid var(--line);background:white;border-radius:10px;padding:8px 12px}
+.hero{padding:56px 0 52px;background:radial-gradient(circle at 85% 15%,rgba(65,105,225,.16),transparent 28%),linear-gradient(135deg,#10213a,#1b3457);color:white;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:45px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#b9caff;font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
+.dot{width:8px;height:8px;background:#35d2ad;border-radius:50%;box-shadow:0 0 0 5px rgba(53,210,173,.12)}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.05;letter-spacing:-.045em;margin:20px 0}
+.hero p{color:#d0d9e8;max-width:650px;font-size:18px}.hero strong{color:white}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:11px;font-weight:750;font-size:14px;border:1px solid transparent;cursor:pointer}
+.primary{background:#fff;color:#142743}.secondary{border-color:#60738f;color:white;background:transparent}.btn:hover{transform:translateY(-1px)}
+.profile-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:25px;box-shadow:0 20px 50px rgba(0,0,0,.12)}
+.avatar{width:78px;height:78px;border-radius:22px;background:linear-gradient(135deg,#7295ff,#24b99a);display:grid;place-items:center;font-size:26px;font-weight:850;color:#fff;margin-bottom:18px}
+.profile-card h2{margin:0;font-size:21px}.profile-card p{font-size:14px;margin:4px 0 18px}.mini{display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.16);padding:10px 0;font-size:13px;color:#d8e2f1}.mini b{color:#fff}
+section{padding:44px 0}.section-head{max-width:700px;margin-bottom:30px}.kicker{color:var(--accent);font-size:12px;font-weight:850;letter-spacing:.15em;text-transform:uppercase}.section-head h2{font-size:clamp(29px,4vw,40px);letter-spacing:-.035em;line-height:1.15;margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:var(--shadow)}.card h3{margin:10px 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.icon{width:42px;height:42px;border-radius:12px;background:#edf2ff;color:var(--accent);display:grid;place-items:center;font-size:20px;font-weight:800}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}.about-copy{font-size:16px;color:var(--muted)}.highlight{background:#eaf8f5;border-left:3px solid var(--accent2);padding:17px 19px;border-radius:0 12px 12px 0;color:#24594f;margin-top:20px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.chip{border:1px solid #dce5f3;background:#fff;color:#33435d;border-radius:999px;padding:8px 13px;font-size:13px;font-weight:650}
+.timeline{display:grid;gap:15px}.item{display:grid;grid-template-columns:170px 1fr;gap:22px;background:white;border:1px solid var(--line);border-radius:15px;padding:21px}.item .date{font-size:13px;color:var(--accent);font-weight:800}.item h3{margin:0 0 5px;font-size:17px}.item p{margin:0;color:var(--muted);font-size:14px}
+.project{display:flex;flex-direction:column;min-height:220px}.project .status{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#16856f;font-weight:850}.project h3{font-size:19px}.project .tagline{margin-top:auto;padding-top:18px;color:var(--accent);font-size:13px;font-weight:750}
+.contact{background:var(--navy);color:white;border-radius:24px;padding:38px;display:flex;justify-content:space-between;gap:25px;align-items:center}.contact p{color:#c4d0e1;margin:8px 0 0}.contact h2{font-size:30px;margin:0}.contact .btn{background:white;color:var(--navy);white-space:nowrap}
+footer{padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.dark{--bg:#0b1422;--surface:#132239;--ink:#edf3ff;--muted:#aab8ce;--line:#263852;--shadow:0 16px 45px rgba(0,0,0,.18)}.dark header{background:rgba(15,29,49,.92)}.dark .menu{background:#132239;color:white}.dark .chip{background:#132239;color:#dce7f7;border-color:#2c405e}.dark .icon{background:#20395d}.dark .item{background:#132239}.dark .highlight{background:#173b39;color:#bce9df}.dark .card{background:#132239}
+@media(max-width:800px){.hero-grid,.about{grid-template-columns:1fr}.profile-card{max-width:430px}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}.hero{padding:36px 0}.grid{grid-template-columns:1fr}.item{grid-template-columns:1fr;gap:5px}.contact{padding:27px;display:block}.contact .btn{margin-top:20px}section{padding:34px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav" id="top"><a class="brand" href="#home">FREDDY<span>.</span>FICKS</a><button class="menu" id="themeBtn" aria-label="Toggle dark mode">◐</button></div>
+<nav id="navigation" class="wrap tabs"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#projects">Projects</a><a href="#impact">Impact</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero tab" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow"><span class="dot"></span> Generative AI Tools Practitioner</div>
+    <h1>Turning ideas into possibilities with Generative AI.</h1>
+    <p>I am <strong>Freddy Ficks</strong>, an emerging Generative AI practitioner interested in applying AI tools to creative work, research, productivity and digital problem-solving — with a commitment to responsible and thoughtful use.</p>
+    <div class="actions"><a class="btn primary" href="#projects">Explore my work ↓</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+  </div>
+  <aside class="profile-card"><div class="avatar">FF</div><h2>Freddy Ficks</h2><p>Generative AI · Digital Creativity · Technology</p>
+    <div class="mini"><span>Professional focus</span><b>Applied AI</b></div><div class="mini"><span>Certification</span><b>WeThinkCode_</b></div><div class="mini"><span>Based in</span><b>South Africa</b></div>
+  </aside>
+</div></section>
+
+<section class="tab" id="about"><div class="wrap">
+  <div class="section-head"><div class="kicker">01 / Professional profile</div><h2>Curious about technology. Focused on practical impact.</h2><p>A developing AI practitioner combining digital skills, creative thinking and a background in technical production.</p></div>
+  <div class="about">
+    <div class="about-copy"><p>I have foundational training in Generative AI and an interest in how accessible AI tools can support people, teams and organisations. My learning includes prompt writing, exploring AI-assisted workflows, understanding responsible AI practices and using digital tools to communicate ideas.</p><p>My professional background in live television and event production has also helped me build practical experience in technical environments, teamwork, preparation and delivering work to production requirements.</p><div class="highlight"><strong>My approach:</strong> use AI as a practical assistant to support human creativity, clear thinking and better ways of working — not as a substitute for judgement or responsibility.</div></div>
+    <div><h3 style="margin-top:0">Areas of interest</h3><div class="skills"><span class="chip">Generative AI tools</span><span class="chip">Prompt engineering</span><span class="chip">AI-assisted content</span><span class="chip">Creative ideation</span><span class="chip">AI research support</span><span class="chip">Digital productivity</span><span class="chip">Responsible AI</span><span class="chip">Digital inclusion</span><span class="chip">Technology learning</span></div></div>
+  </div>
+</div></section>
+
+<section class="tab" id="skills" style="background:rgba(226,234,247,.38)"><div class="wrap">
+  <div class="section-head"><div class="kicker">02 / Skills & competencies</div><h2>Building capability across the AI workflow.</h2><p>Foundational and developing competencies. The focus is on practical application, continuous learning and responsible use.</p></div>
+  <div class="grid">
+    <article class="card"><div class="icon">✦</div><h3>Prompt writing</h3><p>Writing and refining instructions to guide AI tools toward clear, relevant and structured outputs.</p></article>
+    <article class="card"><div class="icon">✧</div><h3>AI-assisted creativity</h3><p>Exploring AI to develop ideas, creative concepts, scripts and content outlines.</p></article>
+    <article class="card"><div class="icon">⌕</div><h3>Research support</h3><p>Using AI to help organise information, explore topics and support learning, while checking important facts.</p></article>
+    <article class="card"><div class="icon">▣</div><h3>Digital productivity</h3><p>Exploring ways AI tools can support planning, drafting, summarising and everyday digital tasks.</p></article>
+    <article class="card"><div class="icon">◎</div><h3>Responsible AI</h3><p>Recognising the importance of human oversight, privacy, accuracy, fairness and ethical use.</p></article>
+    <article class="card"><div class="icon">↗</div><h3>Digital communication</h3><p>Applying digital tools to communicate ideas clearly and contribute to collaborative work.</p></article>
+  </div>
+</div></section>
+
+<section class="tab" id="experience"><div class="wrap">
+  <div class="section-head"><div class="kicker">03 / Education & professional background</div><h2>Learning, experience and continued development.</h2><p>A combination of AI learning, digital inclusion and hands-on technical production experience.</p></div>
+  <div class="timeline">
+    <article class="item"><div class="date">AI certification</div><div><h3>Generative AI Certificate — WeThinkCode_</h3><p>Completed the WeThinkCode_ GenAI Course for Professionals. Certificate of Completion awarded 14 November 2026.</p></div></article>
+    <article class="item"><div class="date">Digital inclusion</div><div><h3>Digital Inclusion & Work Readiness Programme — WeThinkCode_</h3><p>Programme participant focused on digital literacy, workplace readiness, technology awareness and expanding access to digital opportunities.</p></div></article>
+    <article class="item"><div class="date">Professional experience</div><div><h3>Lighting Technician — Live Television & Event Production</h3><p>Approximately nine years of live television broadcasting experience, with a primary focus on lighting and supporting experience in camera, sound and event technical environments.</p></div></article>
+  </div>
+</div></section>
+
+
+<section class="tab" id="credentials"><div class="wrap">
+  <div class="section-head"><div class="kicker">04 / Credentials & achievements</div><h2>Learning recognised. Skills in progress.</h2><p>Formal course completion alongside the learning milestones earned during the programme.</p></div>
+  <div class="about">
+    <article class="card">
+      <div class="status">Certificate of completion</div>
+      <h3>WeThinkCode_ GenAI Course for Professionals</h3>
+      <p><strong>Recipient:</strong> Freddy Ficks</p>
+      <p><strong>Date awarded:</strong> 14 November 2026</p>
+      <p style="margin-top:12px">Completed the WeThinkCode_ GenAI Course for Professionals.</p>
+      <div class="tagline">WeThinkCode_ · 14 Nov 2026</div>
+    </article>
+    <a href="freddy-ficks-wethinkcode-genai-certificate.jpg" target="_blank" rel="noopener">
+      <img src="freddy-ficks-wethinkcode-genai-certificate.jpg" alt="Freddy Ficks certificate of completion for the WeThinkCode_ GenAI Course for Professionals, dated 14 November 2026" style="width:100%;height:auto;border-radius:15px;border:1px solid var(--line);box-shadow:var(--shadow)">
+    </a>
+  </div>
+  <div style="margin-top:30px">
+    <h3>Digital badges earned</h3>
+    <p style="color:var(--muted);font-size:14px">WeThinkCode_ course dashboard: 9 of 13 badges earned · AI Apprentice Level 3 · 863 XP · 87% overall score · 10 of 10 assessments passed.</p>
+    <div class="skills">
+      <span class="chip">✓ First Steps</span><span class="chip">✓ AI Initiated</span><span class="chip">✓ Halfway There</span>
+      <span class="chip">✓ Graduate</span><span class="chip">✓ High Achiever</span><span class="chip">✓ Perfectionist</span>
+      <span class="chip">✓ Consistent Performer</span><span class="chip">✓ Quick Learner</span><span class="chip">✓ Problem Solver</span>
+    </div>
+  </div>
+  <div style="margin-top:44px">
+    <h3>More certificates</h3>
+    <div class="about" style="margin-top:16px">
+      <article class="card">
+        <div class="status">Certificate of completion</div>
+        <h3>Social Employment Fund — SEF Digital Inclusion &amp; SEF Work Readiness</h3>
+        <p><strong>Issued by:</strong> WeThinkCode_</p>
+        <p><strong>Date awarded:</strong> 20 November 2026</p>
+        <p style="margin-top:12px">Covering planning, computational thinking, Python, Java, professional communication and CV writing.</p>
+        <a href="sef-digital-inclusion-certificate.jpg" target="_blank" rel="noopener"><img src="sef-digital-inclusion-certificate.jpg" alt="WeThinkCode_ certificate of completion for Freddy Ficks, SEF Digital Inclusion and SEF Work Readiness, 20 November 2026" style="width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin-top:16px"></a>
+      </article>
+      <article class="card">
+        <div class="status">Certificate of completion</div>
+        <h3>National Certificate in End User Computing (NQF Level 3)</h3>
+        <p><strong>Issued by:</strong> Siyanakekela/We Care Skills Development Centre · MICT SETA</p>
+        <div class="skills"><span class="chip">Microsoft Word</span><span class="chip">Microsoft Excel</span><span class="chip">Microsoft PowerPoint</span><span class="chip">Introduction to computing</span><span class="chip">Email</span><span class="chip">Internet</span><span class="chip">Typing</span></div>
+        <a href="end-user-computing-certificate.jpg" target="_blank" rel="noopener"><img src="end-user-computing-certificate.jpg" alt="Certificate of completion for Freddy Ficks, National Certificate in End User Computing NQF Level 3" style="width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin-top:16px"></a>
+      </article>
+    </div>
+  </div>
+</div></section>
+
+<section class="tab" id="projects" style="background:rgba(226,234,247,.38)"><div class="wrap">
+  <div class="section-head"><div class="kicker">05 / Projects & practical exploration</div><h2>Putting ideas into practice.</h2><p>This section can grow as you complete projects. Current entries are described as learning and development work, not finished client projects.</p></div>
+  <div class="grid">
+    <article class="card project"><div class="status">In development</div><h3>AI-assisted 2D animation concept</h3><p>Exploring the creative workflow for an anime-inspired 2D animated story, including concept direction, character development and script planning with AI assistance.</p><div class="tagline">Creative AI · Story development</div></article>
+    <article class="card project"><div class="status">Professional development</div><h3>AI-powered digital portfolio</h3><p>Building a professional online profile to present AI skills, learning progress, practical experiments and transferable technical experience.</p><div class="tagline">Digital presence · AI literacy</div></article>
+    <article class="card project"><div class="status">Ongoing learning</div><h3>Prompt writing practice</h3><p>Developing clearer prompts by defining the action, target, desired outcome and structure to improve the usefulness of AI-generated responses.</p><div class="tagline">Prompt engineering · Iteration</div></article>
+  </div>
+</div></section>
+
+<section class="tab" id="impact"><div class="wrap">
+  <div class="section-head"><div class="kicker">06 / Community & social impact</div><h2>Technology should create opportunity.</h2><p>Interested in the role of digital skills and responsible AI in creating more inclusive opportunities.</p></div>
+  <div class="card"><h3>Digital inclusion and community development</h3><p>Interested in supporting digital literacy, youth empowerment, technology awareness and access to digital opportunities. I believe practical digital education can help individuals build confidence, participate in the digital economy and explore new pathways to learning and work.</p></div>
+</div></section>
+
+<section class="tab" id="contact"><div class="wrap"><div class="contact"><div><div class="kicker" style="color:#91aaff">07 / Contact</div><h2>Let's connect.</h2><p>Open to learning opportunities, collaboration and entry-level opportunities involving Generative AI and digital skills.</p></div><a class="btn" href="mailto:ficksfreddy19@gmail.com">Email Freddy ↗</a></div>
+  <div class="grid" style="margin-top:17px">
+    <a class="card" href="mailto:ficksfreddy19@gmail.com" style="overflow-wrap:anywhere;display:block"><div class="icon">✉</div><h3>Email</h3><p>ficksfreddy19@gmail.com</p></a>
+    <a class="card" href="tel:+27602413571" style="overflow-wrap:anywhere;display:block"><div class="icon">☎</div><h3>Phone</h3><p>060 241 3571</p></a>
+    <div class="card"><div class="icon">⌖</div><h3>Address</h3><p>Braamfischerville Phase 2, Bram Fischerville, Soweto, 1875, South Africa</p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Freddy Ficks</span><span>Generative AI Tools Practitioner · South Africa</span><a href="#" onclick="window.scrollTo(0,0);return false">Back to top ↑</a></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('themeBtn').addEventListener('click',()=>document.body.classList.toggle('dark'));
+const tabs=[...document.querySelectorAll('.tab')],links=[...document.querySelectorAll('.tabs a')];
+function show(){let id=(location.hash||'#home').slice(1);if(!tabs.some(t=>t.id===id))id='home';
+tabs.forEach(t=>t.classList.toggle('show',t.id===id));
+links.forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.classList.toggle('active',on);if(on)a.scrollIntoView({inline:'center',block:'nearest'})});
+window.scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
